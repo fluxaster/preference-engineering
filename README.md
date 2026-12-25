@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/版本-2.1-2F6FDE" alt="版本 2.1">
-  <a href="https://github.com/fluxaster/preference-engineering/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/fluxaster/preference-engineering/test.yml?branch=main&amp;label=自动测试&amp;logo=github" alt="自动测试状态"></a>
+  <a href="https://github.com/fluxaster/preference-engineering/actions/workflows/test.yml"><img src="https://github.com/fluxaster/preference-engineering/actions/workflows/test.yml/badge.svg?branch=main" alt="自动测试状态"></a>
   <img src="https://img.shields.io/badge/支持-Claude_Code_·_Codex_CLI-2A8F5C" alt="支持 Claude Code 和 Codex CLI">
   <img src="https://img.shields.io/badge/平台-Windows_·_macOS_·_Linux-0A6EBD" alt="平台 Windows、macOS 和 Linux">
   <img src="https://img.shields.io/badge/Python-3.10+-B45309?logo=python&amp;logoColor=white" alt="Python 3.10 或更高版本">
