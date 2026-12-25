@@ -1,4 +1,28 @@
-# 偏好工程
+<p align="center">
+  <img src="assets/icon.svg" width="120" height="120" alt="偏好工程图标">
+</p>
+
+<h1 align="center">偏好工程</h1>
+
+<p align="center"><b>从历史对话中整理个人标准，供 AI 在新任务中按需读取</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/版本-2.1-2F6FDE" alt="版本 2.1">
+  <a href="https://github.com/fluxaster/preference-engineering/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/fluxaster/preference-engineering/test.yml?branch=main&amp;label=自动测试&amp;logo=github" alt="自动测试状态"></a>
+  <img src="https://img.shields.io/badge/支持-Claude_Code_·_Codex_CLI-2A8F5C" alt="支持 Claude Code 和 Codex CLI">
+  <img src="https://img.shields.io/badge/平台-Windows_·_macOS_·_Linux-0A6EBD" alt="平台 Windows、macOS 和 Linux">
+  <img src="https://img.shields.io/badge/Python-3.10+-B45309?logo=python&amp;logoColor=white" alt="Python 3.10 或更高版本">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/许可证-MIT-A3262A" alt="MIT 许可证"></a>
+</p>
+
+<p align="center">
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#核心设计">核心设计</a> ·
+  <a href="#系统架构">系统架构</a> ·
+  <a href="#使用须知">使用须知</a> ·
+  <a href="https://www.bilibili.com/video/BV1ESSuzeEru/">视频介绍</a> ·
+  <a href="#作者与致谢">作者与致谢</a>
+</p>
 
 偏好工程是一套本地个人偏好管理框架，面向高频使用 AI、希望减少重复纠正的个人用户。它从历史对话及文件修改记录中提炼个人偏好与质量标准，建立可持续维护的偏好库，供 AI 在后续任务中按需读取。
 
@@ -50,7 +74,9 @@ preference-engineering/
 ├── USER_GUIDE.md                          用户使用与维护指南
 ├── LICENSE                                MIT 开源协议
 ├── assets/
-│   └── architecture.svg                   系统架构图
+│   ├── icon.svg                           项目图标，另有 PNG 版
+│   ├── architecture.svg                   系统架构图
+│   └── author-card.svg                    作者名片
 ├── personal-judgment/                     独立技能包
 │   ├── SKILL.md                           技能说明与命令速查
 │   ├── SHA256SUMS.txt                     核心程序文件校验清单
@@ -78,4 +104,14 @@ preference-engineering/
 - [A Survey on Personalized Alignment -- The Missing Piece for Large Language Models in Real-World Applications](https://arxiv.org/abs/2503.17003)，2025。综述大语言模型的个性化对齐方法。
 - [A Survey on Personalized and Pluralistic Preference Alignment in Large Language Models](https://arxiv.org/abs/2504.07070)，2025。综述大语言模型的个性化及多元偏好对齐方法。
 
-本项目采用 [MIT License](LICENSE) 开源。
+## 作者与致谢
+
+点击名片访问 GitHub 主页：
+
+<p align="center">
+  <a href="https://github.com/fluxaster"><img src="assets/author-card.svg" width="640" alt="fluxaster，偏好工程作者"></a>
+</p>
+
+- **[fluxaster](https://github.com/fluxaster)**：项目设计与开发维护。
+- **开源协议**：本项目采用 [MIT License](LICENSE) 开源，作者头像不包含在授权范围内。
+- 感谢 [linuxdo](https://linux.do/)社区的各位佬友的支持。

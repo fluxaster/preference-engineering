@@ -29,7 +29,7 @@ scripts/judgment/reading.py
 scripts/judgment/research.py
 scripts/judgment/scan.py
 scripts/judgment/schedule.py""".splitlines()
-KIT = ("README.md", "AGENT_BOOTSTRAP.md", "USER_GUIDE.md", "LICENSE", ".gitignore", ".gitattributes", "assets/architecture.svg")
+KIT = ("README.md", "AGENT_BOOTSTRAP.md", "USER_GUIDE.md", "LICENSE", ".gitignore", ".gitattributes", "assets/icon.svg", "assets/icon.png", "assets/architecture.svg", "assets/author-card.svg")
 MANIFEST = ROOT / "SHA256SUMS.txt"
 
 
