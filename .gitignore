@@ -1,0 +1,20 @@
+# 严禁提交本地用户偏好数据库、聊天索引、学习日志与私人视觉图鉴
+personal-judgment/data/
+personal-judgment/data-old/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak

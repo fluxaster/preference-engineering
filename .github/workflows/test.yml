@@ -1,0 +1,22 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+        python: ["3.10", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      # This repository uses SHA-256 object names, which actions/checkout@v4 cannot fetch.
+      - shell: bash
+        run: |
+          git init --object-format=sha256 .
+          git fetch --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_REF"
+          git checkout FETCH_HEAD
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -I -B personal-judgment/scripts/pack.py --verify
+      - run: python -B -X utf8 -m unittest discover tests
