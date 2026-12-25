@@ -6,6 +6,8 @@
 
 <p align="center"><b>从历史对话中整理个人标准，供 AI 在新任务中按需读取</b></p>
 
+<p align="center">哔哩哔哩介绍视频：<a href="https://www.bilibili.com/video/BV1ESSuzeEru/">https://www.bilibili.com/video/BV1ESSuzeEru/</a></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/版本-2.1-2F6FDE" alt="版本 2.1">
   <a href="https://github.com/fluxaster/preference-engineering/actions/workflows/test.yml"><img src="https://github.com/fluxaster/preference-engineering/actions/workflows/test.yml/badge.svg?branch=main" alt="自动测试状态"></a>
@@ -20,7 +22,6 @@
   <a href="#核心设计">核心设计</a> ·
   <a href="#系统架构">系统架构</a> ·
   <a href="#使用须知">使用须知</a> ·
-  <a href="https://www.bilibili.com/video/BV1ESSuzeEru/">视频介绍</a> ·
   <a href="#作者与致谢">作者与致谢</a>
 </p>
 
